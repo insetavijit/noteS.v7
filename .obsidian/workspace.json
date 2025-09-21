@@ -75,6 +75,7 @@
       {
         "id": "4f4b4fc3b8e492c9",
         "type": "tabs",
+        "dimension": 76.66666666666667,
         "children": [
           {
             "id": "163f2f5d984825ed",
@@ -142,14 +143,22 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Lorem.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Lorem"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "24dc424419c365bc",
+        "type": "tabs",
+        "dimension": 23.333333333333332,
+        "children": [
           {
             "id": "2554cb34db2a5037",
             "type": "leaf",
@@ -160,12 +169,11 @@
               "title": "Source Control"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 577
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -179,7 +187,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "163f2f5d984825ed",
+  "active": "241140e11f3eb054",
   "lastOpenFiles": [
     "Lorem.md",
     "Chartter-project",
