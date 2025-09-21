@@ -11,10 +11,14 @@
             "id": "241140e11f3eb054",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Lorem.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Lorem"
             }
           }
         ]
@@ -61,7 +65,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "288e980c1b9461b6",
@@ -144,13 +149,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "2554cb34db2a5037",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 344,
-    "collapsed": true
+    "width": 577
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -160,11 +175,13 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "241140e11f3eb054",
+  "active": "163f2f5d984825ed",
   "lastOpenFiles": [
+    "Lorem.md",
     "Chartter-project",
     "charter-v1Notes/TAFramework API Reference.md",
     "EnhancedTechnicalAnalyzer Documentation.md",
