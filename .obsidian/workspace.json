@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "5648bb4846da86d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "268301ae9257f57d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "241140e11f3eb054",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ebc66bafed611e91",
+    "type": "split",
+    "children": [
+      {
+        "id": "d65287168da9444c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "864b03d2dd50f008",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cd2f9796ff2d9083",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "288e980c1b9461b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f4b4fc3b8e492c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "163f2f5d984825ed",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "862adb08b12abd0f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "charter-v1Notes/TAFramework API Reference.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TAFramework API Reference"
+            }
+          },
+          {
+            "id": "4062e681a824f248",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b10da96d21d3db8a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ad29da689810c4a5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 344,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "241140e11f3eb054",
+  "lastOpenFiles": [
+    "Chartter-project",
+    "charter-v1Notes/TAFramework API Reference.md",
+    "EnhancedTechnicalAnalyzer Documentation.md",
+    "docs-charter-talibs",
+    "chartter/chartter/docs-v1/intro-api-reff.md",
+    "charter-v1Notes",
+    "Untitled.base",
+    "Technical_Analysis_Framework_Book.md",
+    "Untitled 1.md",
+    "Untitled",
+    "sahayak-readme.md",
+    "tada/Technical_Analysis_Framework_Book.markdown",
+    "Technical_Analysis_Framework_Book 1.markdown",
+    "Technical_Analysis_Framework_Book.markdown",
+    "tada/DataFrames.md",
+    "tada/Untitled 1.md",
+    "tada/Untitled.md",
+    "tada/Xyz.md",
+    "DataFrames.md",
+    "note.Systems.conf/arch-linux/SystemConf.root.md",
+    "archMinimal.md",
+    "note.Systems.conf/arch-linux/toolSet for dev.md",
+    "note.Systems.conf/arch-linux/base-devel.md",
+    "note.Systems.conf/debin/Debian system conf.md",
+    "note.Systems.conf/debin/wpinstll template.md",
+    "note.Systems.conf/debin",
+    "note.Systems.conf/arch-linux",
+    "note.Systems.conf/arch-linux/Setup Ddev.md",
+    "note.Systems.conf/arch-linux/Short-cheet.md",
+    "note.Systems.conf/arch-linux/nginx.md",
+    "note.Systems.conf/arch-linux/Wordpress  development.md",
+    "note.Systems.conf/arch-linux/tmux.md",
+    "note.Systems.conf/arch-linux/tree.md",
+    "note.Systems.conf/arch-linux/curl wget.md",
+    "note.Systems.conf/arch-linux/reflector.md"
+  ]
+}
